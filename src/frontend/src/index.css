@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: Nunito;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url("/assets/fonts/Nunito.woff2") format("woff2");
+}
+@font-face {
+  font-family: "DM Sans";
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+}
+@layer base {
+  :root,
+  .dark {
+    color-scheme: dark;
+    --font-display: "Baloo 2", Nunito, sans-serif;
+    --font-body: Poppins, "DM Sans", sans-serif;
+    --font-mono: monospace;
+    --radius: 1.75rem;
+    --background: 0.157 0.011 345;
+    --foreground: 0.974 0.013 41;
+    --card: 0.181 0.027 345;
+    --card-foreground: var(--foreground);
+    --popover: var(--card);
+    --popover-foreground: var(--foreground);
+    --primary: 0.735 0.174 359;
+    --primary-foreground: var(--background);
+    --secondary: 0.265 0.073 359;
+    --secondary-foreground: var(--foreground);
+    --muted: var(--card);
+    --muted-foreground: 0.842 0.092 2;
+    --accent: 0.637 0.243 5;
+    --accent-foreground: var(--background);
+    --destructive: var(--accent);
+    --destructive-foreground: var(--background);
+    --success: var(--muted-foreground);
+    --success-foreground: var(--background);
+    --warning: var(--primary);
+    --warning-foreground: var(--background);
+    --border: var(--secondary);
+    --input: var(--primary);
+    --ring: var(--muted-foreground);
+    --chart-1: var(--primary);
+    --chart-2: var(--accent);
+    --chart-3: var(--muted-foreground);
+    --chart-4: var(--foreground);
+    --chart-5: var(--secondary);
+    --sidebar: var(--card);
+    --sidebar-foreground: var(--foreground);
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: var(--background);
+    --sidebar-accent: var(--secondary);
+    --sidebar-accent-foreground: var(--foreground);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--ring);
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .logo-screen {
+    mix-blend-mode: screen;
+  }
+  .plum-cover {
+    background: radial-gradient(
+        ellipse at center,
+        oklch(var(--secondary) / 0.63),
+        oklch(var(--background) / 0.94) 95%
+      ), oklch(var(--secondary)) url("/art/soldiers.png") center / cover
+      no-repeat;
+    background-blend-mode: normal, luminosity;
+  }
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}

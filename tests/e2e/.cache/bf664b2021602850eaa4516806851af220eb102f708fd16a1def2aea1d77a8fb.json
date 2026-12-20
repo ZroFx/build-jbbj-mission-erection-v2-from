@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-19T23:09:38.547Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "scroll",
+        "summary": "scroll down on main (1 of 1)",
+        "direction": "down",
+        "target": {
+          "role": "main",
+          "position": {
+            "index": 0,
+            "of": 1
+          }
+        },
+        "times": 3,
+        "spans": 0.8014
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "bounds.e2e.ts::bounds",
+      "targetId": "web",
+      "instructionDigest": "25ad9b383f48e8970158c66f84be4b3853bb98eb60f19ea7ff9305c5ff159231",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "openai.responses",
+      "model": "gpt-6.3-astra"
+    },
+    "summary": "Scrolled down three screens over the aquarium from SWAP. The status still reads “SWAP · 0%,” and the slider value changed from 0 to 1.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "slider",
+        "name": "Exploration position",
+        "value": "1"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "slider",
+        "name": "Exploration position",
+        "value": "0"
+      }
+    ],
+    "endWaitMs": 13362,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

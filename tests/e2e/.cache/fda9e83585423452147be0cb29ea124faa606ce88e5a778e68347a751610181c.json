@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-19T23:09:38.541Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "press",
+        "summary": "press \"End\" on slider \"Exploration position\"",
+        "target": {
+          "role": "slider",
+          "name": "Exploration position"
+        },
+        "key": "End"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "bounds.e2e.ts::bounds",
+      "targetId": "web",
+      "instructionDigest": "24a20ac64982278b69789948cb39ad135e98b982f9f3045d9dcf56f64297a31b",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "openai.responses",
+      "model": "gpt-6.3-astra"
+    },
+    "summary": "Used End on Exploration position to move the slider to the top (10000). The status reads “Challenge timeline · 100%” and the $10M Mount Banfield target is visible.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "status",
+        "name": "Challenge timeline · 100%"
+      },
+      {
+        "role": "heading",
+        "name": "The Long Take"
+      },
+      {
+        "text": "I’ll reenact a Jerry livestream at the community theater. Intermission lasts one block."
+      },
+      {
+        "text": "@OneTakeJake"
+      },
+      {
+        "role": "heading",
+        "name": "ICP on Ice"
+      },
+      {
+        "text": "I’ll carve a life-size frozen Jerry and stream it melting until the last cycle."
+      },
+      {
+        "text": "@ColdWallet"
+      },
+      {
+        "role": "heading",
+        "name": "Mount Banfield"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "status",
+        "name": "Logo · 33%"
+      },
+      {
+        "role": "slider",
+        "name": "Exploration position",
+        "value": "3311"
+      }
+    ],
+    "endWaitMs": 14405,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

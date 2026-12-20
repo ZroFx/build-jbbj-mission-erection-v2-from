@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-19T23:09:38.545Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "hover",
+        "summary": "hover over slider \"Exploration position\"",
+        "target": {
+          "role": "slider",
+          "name": "Exploration position"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "bounds.e2e.ts::bounds",
+      "targetId": "web",
+      "instructionDigest": "2dfa790de07d04ce354d7f84db0f51902bc2bb3f0640c39d69b0df69ef04f501",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "openai.responses",
+      "model": "gpt-6.3-astra"
+    },
+    "summary": "Hovered over Exploration position. The slider thumb is at the top, and the adjacent label reads “Challenge timeline · 100%.” No drag was performed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "The Long Take"
+      },
+      {
+        "text": "I’ll reenact a Jerry livestream at the community theater. Intermission lasts one block."
+      },
+      {
+        "text": "@OneTakeJake"
+      }
+    ],
+    "endWaitMs": 19185,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

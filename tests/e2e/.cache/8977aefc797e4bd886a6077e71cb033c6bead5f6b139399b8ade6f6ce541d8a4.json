@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-19T23:09:38.543Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "scroll",
+        "summary": "scroll up on main (1 of 1)",
+        "direction": "up",
+        "target": {
+          "role": "main",
+          "position": {
+            "index": 0,
+            "of": 1
+          }
+        },
+        "times": 3,
+        "spans": 0.8014
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "bounds.e2e.ts::bounds",
+      "targetId": "web",
+      "instructionDigest": "e3c9b4cff6a14d8a55f824233f3e80a5bf042457065c8e2d62bb83bf57dad395",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "openai.responses",
+      "model": "gpt-6.3-astra"
+    },
+    "summary": "Scrolled up three screens over the aquarium from the summit. Mount Banfield remains visible, and Exploration position stays at 10000 (100%).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "slider",
+        "name": "Exploration position",
+        "value": "9999"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "The Long Take"
+      },
+      {
+        "text": "I’ll reenact a Jerry livestream at the community theater. Intermission lasts one block."
+      },
+      {
+        "text": "@OneTakeJake"
+      },
+      {
+        "role": "slider",
+        "name": "Exploration position",
+        "value": "10000"
+      }
+    ],
+    "endWaitMs": 11983,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

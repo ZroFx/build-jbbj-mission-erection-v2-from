@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "bounds",
+    "kind": "interactive",
+    "goal": "Check camera limits and exploration readout beyond each endpoint",
+    "requirementIndexes": [
+      0,
+      1,
+      6,
+      7,
+      8
+    ],
+    "acceptanceCriteriaIndexes": [
+      2,
+      7
+    ],
+    "steps": [
+      "Drag Exploration position all the way up",
+      "Scroll up over the aquarium past the summit",
+      "Hover over Exploration position",
+      "Drag Exploration position all the way down",
+      "Scroll down over the aquarium beyond SWAP",
+      "Hover over Exploration position"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Mount Banfield"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "@PeakJerry"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Challenge timeline · 100%"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "SWAP · 0%"
+      },
+      {
+        "afterStep": 4,
+        "expectRole": {
+          "role": "slider",
+          "name": "Exploration position"
+        }
+      },
+      {
+        "afterStep": 5,
+        "expectText": "SWAP · 0%"
+      }
+    ]
+  }
+}

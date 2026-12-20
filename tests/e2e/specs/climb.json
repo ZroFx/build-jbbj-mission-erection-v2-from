@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "climb",
+    "kind": "interactive",
+    "goal": "Explore desktop aquarium and fictional summit challenges with preview actions",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "steps": [
+      "Move the pointer over a school near the logo",
+      "Hover over the Exploration position slider",
+      "Drag Exploration position to its top endpoint",
+      "Press SIGN IN",
+      "Press CREATE",
+      "Press Dismiss",
+      "Drag Exploration position to its bottom endpoint"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "SCROLL UP TO CLIMB"
+      },
+      {
+        "afterStep": 0,
+        "assert": "After fading in, the isolated floating logo sits over stationary cover art with moving white schools steering toward the cursor and larger foreground swimmers passing independently."
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Market cap unavailable"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Mount Banfield"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "@PeakJerry"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "$10M target"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Fictional · Pending"
+      },
+      {
+        "afterStep": 2,
+        "assert": "Pink ticks and connectors follow alternating floating previews without overlaps and swimmers continue moving."
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Sign in is unavailable."
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Challenge creation is unavailable."
+      },
+      {
+        "afterStep": 5,
+        "expectNoText": "Preview only"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "SWAP · 0%"
+      },
+      {
+        "afterStep": 6,
+        "expectNoText": "Mount Banfield"
+      }
+    ]
+  }
+}
